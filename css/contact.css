@@ -1,0 +1,8 @@
+
+:root{--accent:#c4492f}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;padding-top:3rem}
+.cgrid .card{text-decoration:none;transition:transform .25s}.cgrid a.card:hover{transform:translateY(-5px)}
+.cgrid small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.cgrid h3{font-size:1.3rem;margin:.4rem 0;word-break:break-word}.cgrid p{color:var(--muted);font-size:.92rem}
+.cta2{text-align:center;padding:3rem 0 0}
+@media(max-width:800px){.cgrid{grid-template-columns:1fr}}
